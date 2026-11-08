@@ -1237,6 +1237,8 @@ p,li,dd,blockquote{text-wrap:pretty}
 .paket .findbar__list{flex:1;margin:22px 0 30px;color:#e9dccd}
 .paket .btn{align-self:flex-start}
 @media (max-width:860px){.pakete{grid-template-columns:1fr}}
+.pakete--3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1240px}.pakete--3 .paket .paket__title{font-size:clamp(2.2rem,2.7vw,2.9rem)}.pakete--3 .paket{overflow:visible}.pakete--3 .paket__badge{top:-13px;right:24px}
+@media (max-width:1080px){.pakete--3{grid-template-columns:1fr;max-width:680px}}
 .pakete .paket .paket__title{font-family:var(--sans);font-style:normal;font-weight:200;font-size:clamp(2.6rem,3.6vw,3.4rem);line-height:1.05;letter-spacing:.01em;margin:14px 0 0;color:#f1e8dd}
 .pakete .paket .paket__sub{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.2rem,1.4vw,1.4rem);line-height:1.35;color:#e2bb82;margin:8px 0 0}
 .pakete .paket .paket__intro{margin:20px 0 0;color:#e9dccd;line-height:1.65}
